@@ -1,0 +1,82 @@
+body {
+    background-color: #080710;
+    font-family: 'Tahoma', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    overflow: hidden;
+}
+
+.background .shape {
+    height: 200px;
+    width: 200px;
+    position: absolute;
+    border-radius: 50%;
+}
+
+.shape:first-child {
+    background: linear-gradient(#1845ad, #23a2f6);
+    left: -80px;
+    top: -80px;
+}
+
+.shape:last-child {
+    background: linear-gradient(to right, #ff512f, #f09819);
+    right: -80px;
+    bottom: -80px;
+}
+
+.card {
+    width: 350px;
+    background-color: rgba(255, 255, 255, 0.13);
+    position: relative;
+    border-radius: 10px;
+    backdrop-filter: blur(10px);
+    border: 2px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0 0 40px rgba(8, 7, 16, 0.6);
+    padding: 50px 35px;
+    text-align: center;
+    color: white;
+}
+
+.card img {
+    border-radius: 50%;
+    margin-bottom: 20px;
+}
+
+.links a {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 20px;
+    background-color: #ffffff;
+    color: #080710;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.links a:hover {
+    background-color: #23a2f6;
+    color: white;
+}
+.game-item {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start; /* چیدمان از راست به چپ */
+    gap: 15px;
+    padding: 10px 15px !important; /* فاصله داخلی دکمه */
+    text-align: right;
+}
+
+.game-item img {
+    width: 30px; /* اندازه آیکون */
+    height: 30px;
+    border-radius: 5px;
+}
+
+.game-item span {
+    flex-grow: 1;
+}
